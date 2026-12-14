@@ -334,7 +334,7 @@ class NovationLaunchpadMk2ProProfileProgrammerMode extends NovationButtonOnlyPro
   ) {
     super({
       getLayout: novationLaunchpadMK2ProProgrammerLayout,
-      noteOffMode: 'note-off',
+      noteOffMode: '0-velocity',
       validatePort: () => {
         const isIncorrectMacosPort =
           connection.name.endsWith('Live Port') ||
