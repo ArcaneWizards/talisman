@@ -1,5 +1,22 @@
 # @talisman-midi/lab
 
+## 0.1.5
+
+### Patch Changes
+
+- 3e0efbf: Adjust Note-Off behavior for Launchpad Pro mk2/3
+
+  The Launchpad Pro MK2 sends a Node On with velocity 0 to indicate a performance
+  pad being released, this update ensures that these MIDI messages are now
+  correctly interpreted as "release" events.
+
+- b88d299: Address testing feedback for LP Pro Mk2
+- Updated dependencies [3e0efbf]
+- Updated dependencies [b88d299]
+- Updated dependencies [2d5aa7a]
+  - @talisman-midi/profiles@0.0.7
+  - @talisman-midi/talisman@0.1.4
+
 ## 0.1.4
 
 ### Patch Changes
